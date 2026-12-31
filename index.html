@@ -100,6 +100,12 @@ p{margin:0 0 1em}
 .fi{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--accent-soft);color:var(--accent)}
 .about{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
 .about p{color:var(--ink2)}
+.guides{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));margin:24px 0 0;padding:0;list-style:none}
+.guides a{display:flex;flex-direction:column;gap:6px;height:100%;background:var(--surface);border:1px solid var(--hair);border-radius:18px;padding:18px 20px;text-decoration:none;transition:transform .15s,border-color .15s}
+.guides a:hover{transform:translateY(-1px);border-color:var(--accent)}
+.guides small{font:700 12px/1.2 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.guides b{font:600 17px/1.3 var(--f-disp);letter-spacing:-.015em}
+.guides span{color:var(--ink2);font-size:14.5px}
 footer{margin-top:clamp(56px,8vw,96px);border-top:1px solid var(--hair);padding:28px 0 40px;font-size:14px;color:var(--ink3)}
 footer p{margin:0 0 8px}
 </style>
@@ -182,6 +188,19 @@ footer p{margin:0 0 8px}
         <h3>Last-train reminder</h3><p>See when the last train leaves your station and get a reminder 10, 20 or 30 minutes before.</p></li>
       <li><span class="fi" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
         <h3>Nearest station</h3><p>Find the closest station and get walking directions in your maps app.</p></li>
+    </ul>
+  </section>
+
+  <section class="sec" aria-labelledby="guides-h">
+    <h2 id="guides-h">Popular commuter guides</h2>
+    <p class="sub">Plain-language guides built directly from each city's fare rules, timetables and station lists.</p>
+    <ul class="guides">
+      <li><a href="https://bengaluru.metroguide.app/guide/fares/"><small>Bengaluru</small><b>How Namma Metro fares work</b><span>Station-count slabs from ₹10 to ₹90, peak vs off-peak card discounts and worked trips.</span></a></li>
+      <li><a href="https://bengaluru.metroguide.app/guide/yellow-pink-lines/"><small>Bengaluru</small><b>Yellow and Pink Lines</b><span>Electronic City, Silk Board and Bannerghatta Road stations, interchanges and first/last trains.</span></a></li>
+      <li><a href="https://bengaluru.metroguide.app/guide/interchanges/"><small>Bengaluru</small><b>Changing lines at Majestic, RV Road &amp; Jayadeva</b><span>Single-ticket transfers and late-evening connection cutoffs across all four lines.</span></a></li>
+      <li><a href="https://bengaluru.metroguide.app/guide/airport-and-hubs/"><small>Bengaluru</small><b>Airport, rail and bus connections</b><span>KSR Railway Station, Yeshwantpur, KR Puram, Kengeri and current BLR airport metro status.</span></a></li>
+      <li><a href="https://punemetroguide.com/guide/hinjawadi-metro/"><small>Pune</small><b>Hinjawadi to the city</b><span>Pink Line stations, exits, District Court changes, two-ticket fares and last trains.</span></a></li>
+      <li><a href="https://punemetroguide.com/guide/fares/"><small>Pune</small><b>How Pune Metro fares work</b><span>Both operator fare charts, two-ticket trips and One Pune card savings.</span></a></li>
     </ul>
   </section>
 
